@@ -44,7 +44,7 @@ For most topics, cover in this order unless the user asks for a narrower focus:
 
 Route deeper work to the matching skill after the concept is clear:
 
-- Reporting and analysis — `hkfrs-18`, `statement-preparation`, `financial-analysis`, `monthly-report-review`, `budget-forecast`
+- Reporting and analysis — `hkfrs-18`, `statement-preparation`, `hkicpa-fs-schedules`, `financial-analysis`, `monthly-report-review`, `budget-forecast`
 - Accounting operations — `journal-entry`, `revenue-recognition`, `lease-accounting`, `ecl-computation`, `deferred-tax`, `inventory-costing`, `fixed-asset-accounting`, `corporate-consolidation`, `automated-reconciliation`, `close-management`
 - Hong Kong tax — `profits-tax`, `salaries-tax`, `tax-planning`
 - Audit and risk — `internal-audit`, `audit-checklist`, `risk-assessment`

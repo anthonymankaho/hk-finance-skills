@@ -10,6 +10,7 @@ const ROUTES = [
   ['automated-reconciliation', /reconcil|bank rec|intercompany match|對帳|銀行調節|往來核對/i],
   ['close-management', /month[ -]?end|period[ -]?end|year[ -]?end|close checklist|closing process|月結|年結|結帳流程/i],
   ['journal-entry', /journal|debit|credit|accrual|prepay|分錄|借貸|應計|預付/i],
+  ['hkicpa-fs-schedules', /big\s*4|big four|note layout|notes? (?:order|format)|movement schedule|lead schedule|disclosure schedule|directors?'? emoluments|schedule\s*4|statutory (?:accounts|financial)|附註|明細表|四大|董事酬金|法定帳/i],
   ['statement-preparation', /financial statement|balance sheet|trial balance|cash flow statement|財務報表|資產負債表|試算表|現金流量表/i],
   ['financial-analysis', /ratio|variance|margin|profitability|financial analy|財務分析|比率|差異分析/i],
   ['budget-forecast', /budget|forecast|預算|預測/i],

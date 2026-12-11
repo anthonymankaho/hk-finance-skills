@@ -20,6 +20,8 @@ Prepare complete financial statements following Hong Kong Financial Reporting St
 4. **Statement of Cash Flows** — HKAS 7
 5. **Notes to Financial Statements** (with accounting policies note first) — HKAS 1.112
 
+Face layout, note order, movement schedules, and lead schedules are in `hkicpa-fs-schedules`. HKFRS 18 profit or loss categories are in `hkfrs-18`.
+
 ## Steps
 
 1. **Classify** each line item to HKFRS category (assets/liabilities/equity/revenue/expenses)

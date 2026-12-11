@@ -37,6 +37,7 @@ Each skill is in its own directory and contains a `SKILL.md` with instructions f
 | `risk-assessment` | Risk identification and assessment |
 | `salaries-tax` | Hong Kong salaries tax |
 | `statement-preparation` | Financial statement preparation |
+| `hkicpa-fs-schedules` | Big 4 / HKICPA financial statement layout, notes, movement schedules, and lead schedules |
 | `tax-planning` | Hong Kong tax planning |
 | `treasury-management` | Treasury and cash management |
 | `working-capital-analysis` | Working capital analysis |
